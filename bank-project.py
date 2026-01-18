@@ -11,7 +11,7 @@ SpecialSym =['$', '@', '#', '%']
 import mysql.connector as sql
 dates1=date.datetime.now()
 
-mycon= sql.connect(host="localhost",user="root",password="12345678",database="hubnet")
+mycon= sql.connect(host="localhost",user="root",password="123456789",database="banking")
 mycur= mycon.cursor()
 while True:
     print("\n")
@@ -421,3 +421,4 @@ while True:
 
 
             
+
